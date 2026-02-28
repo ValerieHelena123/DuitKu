@@ -1,0 +1,52 @@
+{
+  "name": "Transaction",
+  "type": "object",
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": [
+        "income",
+        "expense"
+      ],
+      "description": "Tipe transaksi"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Jumlah uang"
+    },
+    "category": {
+      "type": "string",
+      "description": "Kategori transaksi"
+    },
+    "note": {
+      "type": "string",
+      "description": "Catatan transaksi"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal transaksi"
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": [
+        "cash",
+        "transfer",
+        "gopay",
+        "ovo",
+        "dana",
+        "shopeepay",
+        "kartu_kredit",
+        "kartu_debit",
+        "lainnya"
+      ],
+      "description": "Metode pembayaran"
+    }
+  },
+  "required": [
+    "type",
+    "amount",
+    "category",
+    "date"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "SavingsGoal",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Nama target nabung"
+    },
+    "target_amount": {
+      "type": "number",
+      "description": "Target jumlah uang"
+    },
+    "current_amount": {
+      "type": "number",
+      "description": "Jumlah yang sudah terkumpul"
+    },
+    "target_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Target tanggal tercapai"
+    },
+    "icon": {
+      "type": "string",
+      "description": "Emoji icon"
+    },
+    "color": {
+      "type": "string",
+      "description": "Warna tema goal"
+    }
+  },
+  "required": [
+    "title",
+    "target_amount"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Budget",
+  "type": "object",
+  "properties": {
+    "category": {
+      "type": "string",
+      "description": "Kategori budget"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Jumlah budget"
+    },
+    "month": {
+      "type": "string",
+      "description": "Bulan budget (YYYY-MM)"
+    }
+  },
+  "required": [
+    "category",
+    "amount",
+    "month"
+  ]
+}
